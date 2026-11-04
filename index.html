@@ -13,6 +13,9 @@ developer, HTML">
 </head>
 <body>
 <header>
+    <canvas id="logo" width="120" height="120">
+        HF logo
+    </canvas>
 <h1>Hanan fedlu</h1>
 <img src="images/photo_2026-10-30_06-22-47.jpg" alt="Hanan fedlu" width="200" height="200">
 <p>software Engineering student and aspiring web devloper.</p>
@@ -110,8 +113,12 @@ developer, HTML">
         <label for="lvl-java">Java</label>
         <meter id="lvl-java" value="0.4" min="0" max="1">40%</meter>
     </p>
+    <h3>My Skill Chart</h3>
 
-</section>
+    <canvas id="skillChart" width="300" height="150">
+        A chart showing my programming skill levels.
+    </canvas>
+
    <h3>My Learning Roadmap</h3>
     <ol>
         <li>HTML structure and content</li>
@@ -132,7 +139,6 @@ developer, HTML">
         <dd> Saves Versions of my code and shares my project online.</dd>
     </dl>
 </section>
-
 <section id="Projects">
     <h2>Projects</h2>
     <article>
@@ -339,6 +345,39 @@ developer, HTML">
     <p>&copy;<time> datetime="2026">2026</time> Hanan Fedlu. All rights reserved .</p>
     <p>Last updated:<time datetime="2026-11-04"> 4 november <time> datetime="2026">2026</time></time></p>
 </footer>
+<script>
+    const canvas = document.getElementById('logo');
+    const ctx = canvas.getContext('2d');
+
+    ctx.fillStyle = "#1f5fa8";
+    ctx.fillRect(0, 0, 120, 120);
+
+    ctx.beginPath();
+    ctx.arc(60, 60, 45, 0, 2 * Math.PI);
+    ctx.fillStyle = "white";
+    ctx.fill();
+
+    ctx.fillStyle = "#1f5fa8";
+    ctx.font = "bold 36px Arial";
+    ctx.textAlign = "center";
+    ctx.textBaseline = "middle";
+    ctx.fillText("HF", 60, 62);
+    const chart = document.getElementById('skillChart');
+    const chartCtx = chart.getContext('2d');
+
+    chartCtx.fillStyle = "#1f5fa8";
+    chartCtx.fillRect(20, 46, 40, 84);
+    chartCtx.fillText("Python", 20, 145);
+
+    chartCtx.fillRect(85, 34, 40, 96);
+    chartCtx.fillText("HTML", 85, 145);
+
+    chartCtx.fillRect(150, 82, 40, 48);
+    chartCtx.fillText("Java", 150, 145);
+
+    chartCtx.fillRect(215, 106, 40, 24);
+    chartCtx.fillText("JS", 215, 145);
+</script>
 </body>
 
 </html>

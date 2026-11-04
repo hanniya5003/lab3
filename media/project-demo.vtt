@@ -1,0 +1,20 @@
+WEBVTT
+
+00:00:00.000 --> 00:00:05.000
+First, addition: I enter 12, plus, and 8. The result is 20.
+
+00:00:05.000 --> 00:00:10.000
+Next, subtraction: 12 minus 8 gives 4.
+
+00:00:10.000 --> 00:00:15.000
+For multiplication, 12 times 8 gives 96.
+
+00:00:15.000 --> 00:00:20.000
+For division, 12 divided by 8 gives 1.5.
+
+00:00:20.000 --> 00:00:25.000
+The program also prevents division by zero and displays an error.
+
+00:00:25.000 --> 00:00:30.000
+If I enter an unsupported operator, the program displays Invalid operator.
+

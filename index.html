@@ -16,6 +16,30 @@ developer, HTML">
 <h1>Hanan fedlu</h1>
 <img src="images/photo_2026-10-30_06-22-47.jpg" alt="Hanan fedlu" width="200" height="200">
 <p>software Engineering student and aspiring web devloper.</p>
+    <button type="button"
+            onclick="document.getElementById('hireDialog').showModal()">
+        Hire me
+    </button>
+
+    <dialog id="hireDialog">
+        <h2>Available for internships</h2>
+
+        <p>
+            I am available for internships and freelance web projects
+            from June <time> datetime="2027">2027</time>.
+        </p>
+
+        <p>
+            <a href="#Contact">Send me a message</a>
+            or
+            <a href="files/Hanan_Fedlu_CV-2.pdf" download>download my<abbr title="Cirriculum Vitae">CV</abbr></a>.
+        </p>
+
+        <button type="button"
+                onclick="document.getElementById('hireDialog').close()">
+            Close
+        </button>
+    </dialog>
 <nav><a href="#About">About</a> | <a href="#Skills">Skills</a> | <a href="#Projects">Projects</a> | <a href="#Education">Education</a> | <a href="#Contact">Contact</a> | <a href="projects.html">All Projects</a></nav>
 </header>
 <main>
@@ -24,6 +48,10 @@ developer, HTML">
     <p>I am a 3<sup>rd</sup>year <b>Software Engineering</b> student.I <em>really</em> enjoy building websites, and my current goal is to become a full-stack web developer.</p>
    <p>Languges I have used :<b>Python,C++</b> and <em>a little</em> JavaScript.</p>
         <p>Fun Fact:i am natural problem -solver who to figure out how things work</p>
+    <p>
+        My favourite tag is &lt;main&gt;, because it tells the browser
+        where the important content is &amp; helps screen readers.
+    </p>
     <h3>Hear my introduction</h3>
     <audio controls>
         <source src="media/audio-1.mp3" type="audio/mpeg">
@@ -32,10 +60,13 @@ developer, HTML">
     <aside>
         <h2>what Inspies Me</h2>
         <blockquote>"The secret of getting a head is getting started."<cite>_ Mark Twain</cite></blockquote>
-        <p>My teacher always says<q>practice beats theory</q> ,so I code every day.</p>
+        <p> I believe that learning is a continuous journey. Every challenge gives me an opportunity to improve, and every mistake teaches me something valuable. This is why I find Carol Dweck's talk inspiring. It reminds me that I don't have to know everything today; I just have to keep learning and growing. </p>
+        <h3>A Talk I Recommend</h3>
+        <p> I recommend watching this talk because it teaches us to embrace challenges, learn from mistakes, and believe in our ability to improve. </p>
+        <iframe width="560" height="315" src="https://www.youtube.com/embed/_X0mgOOSpLU" title="The Power of Believing That You Can Improve - Carol Dweck" allowfullscreen> </iframe>
     </aside>
 <section id="Skills">
-    <h2>Skills</h2>
+    <h2> My Skills</h2>
     <ul type="disc">
         <li>Programing Languages</li>
         <ul type="square">
@@ -45,8 +76,10 @@ developer, HTML">
         </ul>
         <li> Web Development</li>
         <ul type="circle">
-           <li>HTML</li>
-            <li>CSS(Learning)</li>
+           <li>
+               <abbr title="Hyper Text Markup Language">HTML</abbr></li>
+            <li>
+                <abbr title="cascading Style sheet">CSS(Learning)</abbr></li>
             <li>JavaScript(next)</li>
         </ul>
         <li>Soft Skills</li>
@@ -55,6 +88,30 @@ developer, HTML">
             <li>Presenting</li>
         </ul>
     </ul>
+    <h3>Skill Levels</h3>
+
+    <p>
+        <label for="lvl-html"><abbr title="Hyper Text Markup Language">HTML</abbr></label>
+        <meter id="lvl-html" value="0.8" min="0" max="1">80%</meter>
+    </p>
+
+    <p>
+        <label for="lvl-python">Python</label>
+        <meter id="lvl-python" value="0.7" min="0" max="1">70%</meter>
+    </p>
+
+    <p>
+        <label for="lvl-js">JavaScript</label>
+        <meter id="lvl-js" value="0.2" min="0" max="1"
+               low="0.3" high="0.7" optimum="1">20%</meter>
+    </p>
+
+    <p>
+        <label for="lvl-java">Java</label>
+        <meter id="lvl-java" value="0.4" min="0" max="1">40%</meter>
+    </p>
+
+</section>
    <h3>My Learning Roadmap</h3>
     <ol>
         <li>HTML structure and content</li>
@@ -101,7 +158,18 @@ developer, HTML">
 <section id="Education">
     <h2>Education</h2>
     <h3>BSc in Software Engineering</h3>
-    <p>Addis Ababa Science and Technology University, 2024-present</p>
+    <p>
+        Addis Ababa Science and Technology University
+        (<abbr title="Addis Ababa Science and Technology University">AASTU</abbr>),
+        <time datetime="2024-09">September <time> datetime="2024">2024</time></time> – present
+    </p>
+    <p>
+        <label for="degree">Degree progress:</label>
+
+        <progress id="degree" value="40" max="100">40%</progress>
+
+        40%
+    </p>
     <table border="1px"style="border-collapse:collapse;">
         <caption>Acadamic Record &mdash; BSc in Software Engineering</caption>
         <thead align="center">
@@ -167,7 +235,7 @@ developer, HTML">
     <br> Ethiopia</p>
 
     <p>Email:<a href="mailto:hananfedlu33@gmail.com">hananfedlu33@gmail.com</a></p>
-    <p>Phone:<a href="tel:+251 974 373 225">+251 974 372 125</a></p>
+    <p>Phone:<a href="tel:+251 974 373 225">+251&nbsp;974&nbsp;372&nbsp;125</a></p>
     <p>Github:<a href="https://github.com/hanniya5003" target="_blank">github.com/hanniya5003</a></p>
     <p>LinkedIn:<a href="https://linkedin.com/in/hanan-fedlu-36a12841b/"target="_blank">linkedin.com/in/hanan-fedlu</a></p>
     <p><a href="files/Hanan_Fedlu_CV-2.pdf" download>Download my CV(PDF)</a></p>
@@ -190,6 +258,16 @@ developer, HTML">
           href="mailto:hananfedlu33@gmail.com"
           alt="Send me an email">
 </map>
+    <h3>Where I Study</h3>
+
+    <iframe
+            src="https://www.google.com/maps?q=Addis+Ababa+Science+and+Technology+University&output=embed"
+            width="600"
+            height="400"
+            title="map ofmy University campus"
+            allowfullscreen
+            loading="lazy">
+    </iframe>
     <h3>Send me a message</h3>
     <form action="thank-you.html" method="post" enctype="multipart/form-data">
         <fieldset>
@@ -258,7 +336,8 @@ developer, HTML">
 </section>
 </main>
 <footer>
-    <p>Copyright 2026 Hanan Fedlu. All rights reserved .</p>
+    <p>&copy;<time> datetime="2026">2026</time> Hanan Fedlu. All rights reserved .</p>
+    <p>Last updated:<time datetime="2026-11-04"> 4 november <time> datetime="2026">2026</time></time></p>
 </footer>
 </body>
 
